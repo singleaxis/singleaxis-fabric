@@ -37,7 +37,7 @@
 
 x-s3-local-tls-image: &s3-local-tls-image
   # The same pinned image as docker-compose.s3-local.yml.
-  image: chrislusf/seaweedfs:4.50@sha256:c2658820e763294a9e9de7b36c81e59b879e3459148351aee4e31a126ca64860
+  image: chrislusf/seaweedfs:4.56@sha256:01e431db4f26c46be5c9a038e52931e7a067066b4d1fa3cbf08f720481f8466d
 
 x-s3-local-tls-bucket: &s3-local-tls-bucket
   BUCKET: ${FABRIC_CONTENT_S3_BUCKET:?set FABRIC_CONTENT_S3_BUCKET in .env}
